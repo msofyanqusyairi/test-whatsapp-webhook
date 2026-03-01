@@ -1,0 +1,14 @@
+{
+  "name": "test-whatsapp-webhook",
+  "version": "1.0.0",
+  "description": "whatsapp webhook test",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "msofyanqusyairi",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
